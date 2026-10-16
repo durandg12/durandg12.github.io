@@ -109,7 +109,7 @@ Work experience
 
 Education
 ======
-**PhD**, [LPSM](https://www.lpsm.paris/), [Sorbonne Université](https://www.sorbonne-universite.fr/), 2015-2018, Paris. Here is my [manuscript](https://durandg12.github.io/files/thesis.pdf) (with minor corrections with respect to the TEL repository [version](https://tel.archives-ouvertes.fr/tel-02374758)) and here are my [defense slides](https://durandg12.github.io/files/26_11_2018_soutenance.pdf).
+**PhD**, [LPSM](https://www.lpsm.paris/), [Sorbonne Université](https://www.sorbonne-universite.fr/), 2015-2018, Paris. Here is my [manuscript](https://durandg12.github.io/files/thesis.pdf) (with minor corrections with respect to the TEL repository [version](https://tel.archives-ouvertes.fr/tel-02374758)) and here are my [defense slides](https://durandg12.github.io/files/2018_11_26_soutenance.pdf).
 
 **Master 2 [Mathématiques pour les sciences du vivant](https://www.imo.universite-paris-saclay.fr/-Mathematiques-Sciences-du-Vivant)**, Université Paris-Sud (now [Université Paris-Saclay](https://www.universite-paris-saclay.fr/)), 2014-2015, Orsay.
 
