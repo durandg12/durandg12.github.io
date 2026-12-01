@@ -28,18 +28,22 @@ Publications
 ======
 
 ## Published papers
+**Fast confidence bounds for the false discovery proportion over a path of hypotheses**, G. Durand, [Computo (2025)](https://computo-journal.org/published-202510-durand-fast/). Open access.
+
 **Post hoc false positive control for structured hypotheses**, G. Durand, G. Blanchard, P. Neuvial, E. Roquain, [Scandinavian Journal of Statistics 47.4 (2020), pp. 1114–1148](https://onlinelibrary.wiley.com/doi/abs/10.1111/sjos.12453). Accepted version is on arXiv: [arXiv:1807.01470](https://arxiv.org/abs/1807.01470).
 
-**Adaptive *p*-value weighting with power optimality**, G. Durand, [Electronic Journal of Statistics 13.2 (2019), pp. 3336–3385](https://projecteuclid.org/euclid.ejs/1569377056).
+**Adaptive *p*-value weighting with power optimality**, G. Durand, [Electronic Journal of Statistics 13.2 (2019), pp. 3336–3385](https://projecteuclid.org/euclid.ejs/1569377056). Open access.
 
-**New FDR bounds for discrete and heterogeneous tests**, S. Döhler, E. Roquain, G. Durand, [Electronic Journal of Statistics 12.1 (2018), pp. 1867–1900](https://projecteuclid.org/euclid.ejs/1528855551).
+**New FDR bounds for discrete and heterogeneous tests**, S. Döhler, E. Roquain, G. Durand, [Electronic Journal of Statistics 12.1 (2018), pp. 1867–1900](https://projecteuclid.org/euclid.ejs/1528855551). Open access.
 
-**Performance of epistasis detection methods in semi-simulated GWAS**, C. Chatelain, G. Durand, V. Thuillier, F. Augé, [BMC Bioinformatics 19.231 (2018)](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2229-8).
+**Performance of epistasis detection methods in semi-simulated GWAS**, C. Chatelain, G. Durand, V. Thuillier, F. Augé, [BMC Bioinformatics 19.231 (2018)](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2229-8). Open access.
 
-**Fixation probability in a two-locus intersexual selection model**, G. Durand, S. Lessard, [Theoretical population biology 109 (2016), pp. 75–87](https://www.sciencedirect.com/science/article/pii/S0040580916300028).
+**Fixation probability in a two-locus intersexual selection model**, G. Durand, S. Lessard, [Theoretical population biology 109 (2016), pp. 75–87](https://www.sciencedirect.com/science/article/pii/S0040580916300028). Accepted version is on HAL: [hal-01361671](https://hal.science/hal-01361671).
 
 ## Preprints
-**A fast algorithm to compute a curve of confidence upper bounds for the False Discovery Proportion using a reference family with a forest structure**, G. Durand, [arXiv:2502.03849](https://arxiv.org/abs/2502.03849).
+**On strongly coherent confidence envelopes for the false discoveries**, R. Périer, G. Blanchard, G. Durand, [arXiv:2610.22601](https://arxiv.org/abs/2610.22601).
+
+**Confidence envelopes for the false discoveries with heterogeneous data**, R. Périer, G. Blanchard, S. D*ohler, G. Durand, E. Roquain, [arXiv:2604.11812](https://arxiv.org/abs/2604.11812).
 
 **FDR control and FDP bounds for conformal link prediction**, G. Blanchard, G. Durand, A. Marandon-Carlhian, R. Périer, [arXiv:2404.02542](https://arxiv.org/abs/2404.02542).
 
@@ -47,12 +51,14 @@ Publications
 
 Software
 ======
-R package sansSouci on [GitHub](https://github.com/pneuvial/sanssouci). Post hoc bounds on the number of false positives of any selected set of hypotheses.
+R package sansSouci on [GitHub](github.com/sanssouci-org/sanssouci). Post hoc bounds on the number of false positives of any selected set of hypotheses. P. Neuvial, G. Blanchard, G. Durand, E. Roquain and N. Enjalbert-Courrech (2026).
 
-R package DiscreteFDR on [CRAN](https://cran.r-project.org/web/packages/DiscreteFDR/index.html). Multiple testing procedures controlling the FDR for *p*-values with discrete support.
+R package DiscreteFDR on [CRAN](https://cran.r-project.org/web/packages/DiscreteFDR/index.html). Multiple testing procedures controlling the FDR for *p*-values with discrete support. S. Döhler, F. Junge, G. Durand (2026).
 
 Selected Talks
 ======
+**Tests multiples pour données discrètes**, Séminaire de Statistique et Optimisation, May 2026, Toulouse. [Slides](https://durandg12.github.io/files/2026_05_12_Toulouse).
+
 **Contrôle post hoc des faux positifs pour des hypothèses structurées**, Séminaire de Statistique du MAP5, November 2024, Paris. [Slides](https://durandg12.github.io/files/2024_11_15_MAP5.pdf).
 
 **Contrôle post hoc des faux positifs pour des hypothèses structurées**, Séminaire de Probabilités et Statistique de l'IMAG, November 2023, Montpellier. [Slides](https://durandg12.github.io/files/2023_11_13_IMAG.pdf).
