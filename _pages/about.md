@@ -17,12 +17,13 @@ You can find more information in my [Curriculum Vitae](https://durandg12.github.
 
 ## Research interests
 
-* Multiple testing, FDR and FDP control
-* p-value weighting and power optimality
-* Discrete multiple testing
-* Selective inference, post hoc inference
+* Multiple testing (MT), FDR and FDP control
+* _p_-value weighting and power optimality
+* MT with discrete heterogeneous data
+* Selective/post hoc inference with confidence enveloppes for the FDP
 * Conformal inference
 * Applications to omics data
+* Teaching of statistics
 
 Publications
 ======
