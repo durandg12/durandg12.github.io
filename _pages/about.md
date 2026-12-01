@@ -18,10 +18,11 @@ You can find more information in my [Curriculum Vitae](https://durandg12.github.
 ## Research interests
 
 * Multiple testing (MT), FDR and FDP control
-* _p_-value weighting and power optimality
+* _p_-value weighting and power optimality in MT
 * MT with discrete heterogeneous data
 * Selective/post hoc inference with confidence enveloppes for the FDP
-* Conformal inference
+* Conformal inference, conformal _p_-values
+* MT with _e_-values
 * Applications to omics data
 * Teaching of statistics
 
@@ -132,6 +133,6 @@ Education
 ======
 **PhD**, [LPSM](https://www.lpsm.paris/), [Sorbonne Université](https://www.sorbonne-universite.fr/), 2015-2018, Paris. Here is my [manuscript](https://durandg12.github.io/files/thesis.pdf) (with minor corrections with respect to the TEL repository [version](https://tel.archives-ouvertes.fr/tel-02374758)) and here are my [defense slides](https://durandg12.github.io/files/2018_11_26_soutenance.pdf).
 
-**Master 2 [Mathématiques pour les sciences du vivant](https://www.imo.universite-paris-saclay.fr/-Mathematiques-Sciences-du-Vivant)**, Université Paris-Sud (now [Université Paris-Saclay](https://www.universite-paris-saclay.fr/)), 2014-2015, Orsay.
+**Master 2 [Mathématiques pour les sciences du vivant](https://sites.google.com/view/m2-msv/accueil)**, Université Paris-Sud (now [Université Paris-Saclay](https://www.universite-paris-saclay.fr/)), 2014-2015, Orsay.
 
 **[École polytechnique](https://www.polytechnique.edu/)**, cycle ingénieur, 2011-2015, Palaiseau.
