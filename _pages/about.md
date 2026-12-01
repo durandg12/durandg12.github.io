@@ -94,6 +94,7 @@ For the Master 2 Mathématiques & IA:
 
 For my Mathematical Statistics teaching at ENSAE:
 --------
+Textbook to be added.
 
 [comment]: <> ([The textbook](https://durandg12.github.io/files/poly.pdf), in French.)
 
