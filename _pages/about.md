@@ -79,6 +79,22 @@ Selected Talks
 
 **An extension of the Benjamini and Hochberg procedure using data-driven optimal weights with grouped hypothesis**, Journées MAS, August 2016, Grenoble. [Slides](https://durandg12.github.io/files/2016_08_29_MAS.pdf).
 
+Students
+========
+
+## Postdoc
+* [Mehdi Khribch](https://mehdi-khribch.github.io/), 2026-2028, with G. Blanchard and I. Castillo.
+
+## PhD
+* [Romain Périer](https://romainperier.github.io/), 2023-2026, with G. Blanchard. Now ATER at Université Paris-Saclay.
+
+## Master
+* [Mohammed-Émir Bettahar](https://www.linkedin.com/in/mohammed-%C3%A9mir-bettahar-525a1027a/), 2026, M1 internship.
+* [Aurèle Mingam](https://github.com/MingamA) and [Terence Viaud](https://www.researchgate.net/profile/Terence-Viaud), 2023, M1 project.
+* [Romain Périer](https://romainperier.github.io/), 2023, M2 internship.
+* [Auriane Gabaut](https://agabaut.pages.math.cnrs.fr/auriane-gabaut/) and [Alexandre Perrin](https://alex-perrin.github.io/AlexandrePerrin.github.io/), 2023, M2 project.
+* [Seydina-Ousmane Niang](https://sniang02.github.io/), 2022, M1 internship.
+
 Teaching
 ========
 
@@ -117,4 +133,4 @@ Education
 
 **Master 2 [Mathématiques pour les sciences du vivant](https://www.imo.universite-paris-saclay.fr/-Mathematiques-Sciences-du-Vivant)**, Université Paris-Sud (now [Université Paris-Saclay](https://www.universite-paris-saclay.fr/)), 2014-2015, Orsay.
 
-**Diplôme de l'X**, [École polytechnique](https://www.polytechnique.edu/), 2011-2015, Palaiseau.
+**[École polytechnique](https://www.polytechnique.edu/)**, cycle ingénieur, 2011-2015, Palaiseau.
